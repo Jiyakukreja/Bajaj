@@ -5,7 +5,7 @@ const { getSingleWordAnswer } = require("./aiService");
 
 const app = express();
 const port = process.env.PORT || 3000;
-const officialEmail = process.env.OFFICIAL_EMAIL || "YOUR_CHITKARA_EMAIL";
+const officialEmail = "jiya1860.be23@chitkara.edu.in" || "YOUR_CHITKARA_EMAIL";
 
 app.use(express.json());
 
